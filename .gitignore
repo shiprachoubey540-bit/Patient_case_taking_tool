@@ -32,3 +32,16 @@ __pycache__/
 .env
 
 backend/kiosk-backend/data/
+
+*.env
+.env
+.env
+.venv/
+__pycache__/
+*.pyc
+backend/converse-module/eval/results/
+.env
+.venv/
+__pycache__/
+*.pyc
+backend/converse-module/eval/results/
